@@ -1,0 +1,76 @@
+/*
+   DocuMind Custom Theme
+   Ivory Background, Charcoal Text, Forest Green Accents
+*/
+
+:root {
+    --bg-color: #FDFCF0;        /* Warm Ivory */
+    --text-color: #2D2D2D;      /* Charcoal */
+    --accent-color: #2E4D2F;    /* Muted Forest Green */
+    --border-color: #D1D1D1;
+    --font-serif: 'Georgia', serif;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body, .main {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-sans);
+}
+
+/* Headers */
+h1, h2, h3 {
+    font-family: var(--font-serif);
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+/* Sidebar & Containers */
+.block-container {
+    max-width: 800px;
+    padding: 2rem;
+}
+
+/* Buttons */
+.stButton>button {
+    background-color: var(--accent-color);
+    color: white;
+    border-radius: 4px;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.stButton>button:hover {
+    opacity: 0.9;
+}
+
+/* Chat Inputs */
+.stTextInput input, .stTextArea textarea {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+/* Success/Info boxes */
+.stAlert {
+    border-radius: 8px;
+    border: 1px solid var(--accent-color);
+    background-color: rgba(46, 77, 47, 0.1);
+}
+
+/* Layout adjustments */
+.css-main {
+    background-color: var(--bg-color);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #eee;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--accent-color);
+}
